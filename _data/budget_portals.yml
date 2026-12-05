@@ -1,0 +1,529 @@
+- name: "Albay Province"
+  portal: "[albay-transparency-portal.vercel.app](https://albay-transparency-portal.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/Pseudoman21/albay-transparency-portal)"
+  repo_owner: "Pseudoman21"
+  repo_name: "albay-transparency-portal"
+  maintainer: "[@Pseudoman21](https://github.com/Pseudoman21)"
+  maintainers:
+    - handle: "Pseudoman21"
+      url: "https://github.com/Pseudoman21"
+      profile: false
+- name: "Alcala, Pangasinan"
+  portal: "[budget.betteralcala.org](https://budget.betteralcala.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betteralcala.org](https://betteralcala.org)"
+  repo: "[GitHub](https://github.com/melmarj0nes23/budget)"
+  repo_owner: "melmarj0nes23"
+  repo_name: "budget"
+  maintainer: "[@melmarj0nes23](https://github.com/melmarj0nes23)"
+  maintainers:
+    - handle: "melmarj0nes23"
+      url: "https://github.com/melmarj0nes23"
+      profile: false
+- name: "Allen, Northern Samar"
+  portal: "[transparency.betterallen.org](https://transparency.betterallen.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterallen.org](https://betterallen.org)"
+  repo: "[GitHub](https://github.com/ausdotsn50/transparency-portal-allen)"
+  repo_owner: "ausdotsn50"
+  repo_name: "transparency-portal-allen"
+  maintainer: "[@ausdotsn50](https://github.com/ausdotsn50)"
+  maintainers:
+    - handle: "ausdotsn50"
+      url: "https://github.com/ausdotsn50"
+      profile: false
+- name: "Bagabag, Nueva Vizcaya"
+  portal: "[budget.betterbagabag.org](https://budget.betterbagabag.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbagabag.org](https://betterbagabag.org)"
+  repo: "[GitHub](https://github.com/marttidumangeng/nueva-vizcaya-transparency-portal)"
+  repo_owner: "marttidumangeng"
+  repo_name: "nueva-vizcaya-transparency-portal"
+  maintainer: "[@marttidumangeng](https://github.com/marttidumangeng)"
+  maintainers:
+    - handle: "marttidumangeng"
+      url: "https://github.com/marttidumangeng"
+      profile: false
+- name: "Bagac, Bataan"
+  portal: "[budget.betterbagac.org](https://budget.betterbagac.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbagac.org](https://betterbagac.org)"
+  repo: "[GitHub](https://github.com/betterbagac/transparency-portal)"
+  repo_owner: "betterbagac"
+  repo_name: "transparency-portal"
+  maintainer: "[@jmrec](https://github.com/jmrec)"
+  maintainers:
+    - handle: "jmrec"
+      url: "/maintainers/jmrec/"
+      profile: true
+- name: "Bataan Province"
+  portal: "[budget.betterbataan.workers.dev](https://budget.betterbataan.workers.dev)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/betterbataan/transparency-portal)"
+  repo_owner: "betterbataan"
+  repo_name: "transparency-portal"
+  maintainer: "[@jmrec](https://github.com/jmrec)"
+  maintainers:
+    - handle: "jmrec"
+      url: "/maintainers/jmrec/"
+      profile: true
+- name: "Batangas Province"
+  portal: "[betterbatangas.org](https://betterbatangas.org)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/pogicodes/batangas-transparency-portal)"
+  repo_owner: "pogicodes"
+  repo_name: "batangas-transparency-portal"
+  maintainer: "[@pogicodes](https://github.com/pogicodes)"
+  maintainers:
+    - handle: "pogicodes"
+      url: "https://github.com/pogicodes"
+      profile: false
+- name: "Bukidnon Province"
+  portal: "[budget.betterbukidnon.org](https://budget.betterbukidnon.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbukidnon.org](https://betterbukidnon.org)"
+  repo: "-"
+  maintainer: "[@DMNCDLPRT](https://github.com/DMNCDLPRT)"
+  maintainers:
+    - handle: "DMNCDLPRT"
+      url: "https://github.com/DMNCDLPRT"
+      profile: false
+- name: "Bulacan Province"
+  portal: "[budget-betterbulacan.vercel.app](https://budget-betterbulacan.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/KyneLaggui/transparency-portal-bulacan)"
+  repo_owner: "KyneLaggui"
+  repo_name: "transparency-portal-bulacan"
+  maintainer: "[@KyneLaggui](https://github.com/KyneLaggui)"
+  maintainers:
+    - handle: "KyneLaggui"
+      url: "https://github.com/KyneLaggui"
+      profile: false
+- name: "Bulakan, Bulacan"
+  portal: "[budget.betterbulakan.org](https://budget.betterbulakan.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterbulakan.org](https://betterbulakan.org/)"
+  repo: "[GitHub](https://github.com/betterbulakan/transparency-portal)"
+  repo_owner: "betterbulakan"
+  repo_name: "transparency-portal"
+  maintainer: "[@kuyacarlo](https://github.com/kuyacarlo)"
+  maintainers:
+    - handle: "kuyacarlo"
+      url: "https://github.com/kuyacarlo"
+      profile: false
+- name: "Cabanatuan City, Nueva Ecija"
+  portal: "[transparency.bettercabanatuan.org](https://transparency.bettercabanatuan.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettercabanatuan.org](https://bettercabanatuan.org)"
+  repo: "[GitHub](https://github.com/BetterCabanatuan/bettercabanatuan-transparency-portal)"
+  repo_owner: "BetterCabanatuan"
+  repo_name: "bettercabanatuan-transparency-portal"
+  maintainer: "[@joshuagemvicente](https://github.com/joshuagemvicente), [@iampoll](https://github.com/iampoll)"
+  maintainers:
+    - handle: "joshuagemvicente"
+      url: "https://github.com/joshuagemvicente"
+      profile: false
+    - handle: "iampoll"
+      url: "https://github.com/iampoll"
+      profile: false
+- name: "Calapan City, Oriental Mindoro"
+  portal: "[budget.bettercalapan.org](https://budget.bettercalapan.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettercalapan.org](https://bettercalapan.org)"
+  repo: "[GitHub](https://github.com/bettercalapan/transparency)"
+  repo_owner: "bettercalapan"
+  repo_name: "transparency"
+  maintainer: "[@arvingarciabtw](https://github.com/arvingarciabtw)"
+  maintainers:
+    - handle: "arvingarciabtw"
+      url: "https://github.com/arvingarciabtw"
+      profile: false
+- name: "Catanduanes Province"
+  portal: "[bettercatanduanes.org/transparency](https://bettercatanduanes.org/transparency)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettercatanduanes.org](https://bettercatanduanes.org)"
+  repo: "-"
+  maintainer: "[@VLDCNDN](https://github.com/VLDCNDN)"
+  maintainers:
+    - handle: "VLDCNDN"
+      url: "https://github.com/VLDCNDN"
+      profile: false
+- name: "Corella, Bohol"
+  portal: "[bettercorella.vercel.app/transparency](https://bettercorella.vercel.app/transparency)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettercorella.vercel.app](https://bettercorella.vercel.app)"
+  repo: "[GitHub](https://github.com/ashdroidcmd/bettercorella)"
+  repo_owner: "ashdroidcmd"
+  repo_name: "bettercorella"
+  maintainer: "[@ashdroidcmd](https://github.com/ashdroidcmd)"
+  maintainers:
+    - handle: "ashdroidcmd"
+      url: "https://github.com/ashdroidcmd"
+      profile: false
+- name: "Cuyapo, Nueva Ecija"
+  portal: "[cuyapo-budget.vercel.app](https://cuyapo-budget.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/adeidei/cuyapo-budget)"
+  repo_owner: "adeidei"
+  repo_name: "cuyapo-budget"
+  maintainer: "[@adeidei](https://github.com/adeidei)"
+  maintainers:
+    - handle: "adeidei"
+      url: "https://github.com/adeidei"
+      profile: false
+- name: "Guimba, Nueva Ecija"
+  portal: "[guimba-budget.vercel.app](https://guimba-budget.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/adeidei/guimba-budget)"
+  repo_owner: "adeidei"
+  repo_name: "guimba-budget"
+  maintainer: "[@adeidei](https://github.com/adeidei)"
+  maintainers:
+    - handle: "adeidei"
+      url: "https://github.com/adeidei"
+      profile: false
+- name: "Iligan City, Lanao del Norte"
+  portal: "[budget.betteriligancity.org](https://budget.betteriligancity.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betteriligancity.org](https://betteriligancity.org/)"
+  repo: "[GitHub](https://github.com/KishonShrill/transparency-portal)"
+  repo_owner: "KishonShrill"
+  repo_name: "transparency-portal"
+  maintainer: "[@KishonShrill](https://github.com/KishonShrill)"
+  maintainers:
+    - handle: "KishonShrill"
+      url: "/maintainers/KishonShrill/"
+      profile: true
+- name: "Ilocos Norte Province"
+  portal: "[budget.betterilocosnorte.org](https://budget.betterilocosnorte.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "-"
+  repo: "-"
+  maintainer: "[@russellraed](https://github.com/russellraed)"
+  maintainers:
+    - handle: "russellraed"
+      url: "https://github.com/russellraed"
+      profile: false
+- name: "Lapu-Lapu City, Cebu"
+  portal: "[betterlapulapu.org/government/budget-projects](https://www.betterlapulapu.org/government/budget-projects)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterlapulapu.org](https://betterlapulapu.org)"
+  repo: "-"
+  maintainer: "[@iyanski](https://github.com/iyanski)"
+  maintainers:
+    - handle: "iyanski"
+      url: "https://github.com/iyanski"
+      profile: false
+- name: "Las Piñas City, Metro Manila"
+  portal: "[budget.betterlaspinas.org](https://budget.betterlaspinas.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterlaspinas.org](https://betterlaspinas.org)"
+  repo: "[GitHub](https://github.com/betterlaspinas/budget)"
+  repo_owner: "betterlaspinas"
+  repo_name: "budget"
+  maintainer: "[@jmacj](https://github.com/jmacj), [@Martin-Enghoy](https://github.com/Martin-Enghoy)"
+  maintainers:
+    - handle: "jmacj"
+      url: "/maintainers/jmacj/"
+      profile: true
+    - handle: "Martin-Enghoy"
+      url: "https://github.com/Martin-Enghoy"
+      profile: false
+- name: "Leganes, Iloilo"
+  portal: "[leganes-budget-transparency-portal.onrender.com](https://leganes-budget-transparency-portal.onrender.com/)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/kedalisay/leganes-budget-transparency-portal)"
+  repo_owner: "kedalisay"
+  repo_name: "leganes-budget-transparency-portal"
+  maintainer: "[@kedalisay](https://github.com/kedalisay)"
+  maintainers:
+    - handle: "kedalisay"
+      url: "https://github.com/kedalisay"
+      profile: false
+- name: "Leyte Province"
+  portal: "[betterleyte.vercel.app](https://betterleyte.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/rodneyestrada-dev/betterleyte)"
+  repo_owner: "rodneyestrada-dev"
+  repo_name: "betterleyte"
+  maintainer: "[@rodneyestrada-dev](https://github.com/rodneyestrada-dev)"
+  maintainers:
+    - handle: "rodneyestrada-dev"
+      url: "https://github.com/rodneyestrada-dev"
+      profile: false
+- name: "Lipa City, Batangas"
+  portal: "[betterlipa2027budget.netlify.app](https://betterlipa2027budget.netlify.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/Angelito1986/lipa-city-transparency-portal)"
+  repo_owner: "Angelito1986"
+  repo_name: "lipa-city-transparency-portal"
+  maintainer: "[@Angelito1986](https://github.com/Angelito1986)"
+  maintainers:
+    - handle: "Angelito1986"
+      url: "/maintainers/Angelito1986/"
+      profile: true
+- name: "Los Baños, Laguna"
+  portal: "[budget.betterlb.org](https://budget.betterlb.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterlb.org](https://betterlb.org)"
+  repo: "-"
+  maintainer: "[@miconficker](https://github.com/miconficker)"
+  maintainers:
+    - handle: "miconficker"
+      url: "https://github.com/miconficker"
+      profile: false
+- name: "Manila City, Metro Manila"
+  portal: "[budget.bettermanila.org](https://budget.bettermanila.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettermanila.org](https://bettermanila.org)"
+  repo: "[GitHub](https://github.com/aeschyllus/transparency-portal-manila)"
+  repo_owner: "aeschyllus"
+  repo_name: "transparency-portal-manila"
+  maintainer: "[@aeschyllus](https://github.com/aeschyllus)"
+  maintainers:
+    - handle: "aeschyllus"
+      url: "https://github.com/aeschyllus"
+      profile: false
+- name: "Marinduque Province"
+  portal: "[budget-bettermarinduque.vercel.app](https://budget-bettermarinduque.vercel.app)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettermarinduque.vercel.app](https://bettermarinduque.vercel.app)"
+  repo: "[GitHub](https://github.com/b0urbonn/transparency-portal)"
+  repo_owner: "b0urbonn"
+  repo_name: "transparency-portal"
+  maintainer: "[@b0urbonn](https://github.com/b0urbonn)"
+  maintainers:
+    - handle: "b0urbonn"
+      url: "https://github.com/b0urbonn"
+      profile: false
+- name: "Miagao, Iloilo"
+  portal: "[bettermiagao.org/budget](https://bettermiagao.org/budget)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettermiagao.org](https://bettermiagao.org)"
+  repo: "[GitHub](https://github.com/joebertj/bettermiagao)"
+  repo_owner: "joebertj"
+  repo_name: "bettermiagao"
+  maintainer: "[@joebertj](https://github.com/joebertj)"
+  maintainers:
+    - handle: "joebertj"
+      url: "https://github.com/joebertj"
+      profile: false
+- name: "Morong, Rizal"
+  portal: "[budget.bettermorong.org](https://budget.bettermorong.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettermorong.org](https://bettermorong.org/)"
+  repo: "[GitHub](https://github.com/carlodandan/transparency-portal-morong)"
+  repo_owner: "carlodandan"
+  repo_name: "transparency-portal-morong"
+  maintainer: "[@carlodandan](https://github.com/carlodandan)"
+  maintainers:
+    - handle: "carlodandan"
+      url: "https://github.com/carlodandan"
+      profile: false
+- name: "Nampicuan, Nueva Ecija"
+  portal: "[nampicuan-budget.vercel.app](https://nampicuan-budget.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/adeidei/nampicuan-budget)"
+  repo_owner: "adeidei"
+  repo_name: "nampicuan-budget"
+  maintainer: "[@adeidei](https://github.com/adeidei)"
+  maintainers:
+    - handle: "adeidei"
+      url: "https://github.com/adeidei"
+      profile: false
+- name: "Nueva Vizcaya Province"
+  portal: "[betternuevavizcaya.org](https://betternuevavizcaya.org)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/marttidumangeng/nueva-vizcaya-transparency-portal)"
+  repo_owner: "marttidumangeng"
+  repo_name: "nueva-vizcaya-transparency-portal"
+  maintainer: "[@marttidumangeng](https://github.com/marttidumangeng)"
+  maintainers:
+    - handle: "marttidumangeng"
+      url: "https://github.com/marttidumangeng"
+      profile: false
+- name: "Pagbilao, Quezon"
+  portal: "[betterpagbilao.org/transparency/budget](https://betterpagbilao.org/transparency/budget)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterpagbilao.org](https://betterpagbilao.org)"
+  repo: "[GitHub](https://github.com/rallion90/better-pagbilao)"
+  repo_owner: "rallion90"
+  repo_name: "better-pagbilao"
+  maintainer: "[@rallion90](https://github.com/rallion90)"
+  maintainers:
+    - handle: "rallion90"
+      url: "/maintainers/rallion90/"
+      profile: true
+- name: "Pampanga Province"
+  portal: "[betterpampanga.vercel.app](https://betterpampanga.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/Pseudoman21/betterpampanga)"
+  repo_owner: "Pseudoman21"
+  repo_name: "betterpampanga"
+  maintainer: "[@Pseudoman21](https://github.com/Pseudoman21)"
+  maintainers:
+    - handle: "Pseudoman21"
+      url: "https://github.com/Pseudoman21"
+      profile: false
+- name: "Puerto Princesa City, Palawan"
+  portal: "[budget.betterpuertoprincesa.org](https://budget.betterpuertoprincesa.org)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[betterpuertoprincesa.org](https://betterpuertoprincesa.org)"
+  repo: "[GitHub](https://github.com/BetterPuertoPrincesa/transparency-portal)"
+  repo_owner: "BetterPuertoPrincesa"
+  repo_name: "transparency-portal"
+  maintainer: "[@hmcldryl](https://github.com/hmcldryl)"
+  maintainers:
+    - handle: "hmcldryl"
+      url: "https://github.com/hmcldryl"
+      profile: false
+- name: "Rosario, Batangas"
+  portal: "[rosario-betterbatangas.vercel.app](https://rosario-betterbatangas.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/BetterWatchMen/better-rosario)"
+  repo_owner: "BetterWatchMen"
+  repo_name: "better-rosario"
+  maintainer: "[@BetterWatchMen](https://github.com/BetterWatchMen)"
+  maintainers:
+    - handle: "BetterWatchMen"
+      url: "https://github.com/BetterWatchMen"
+      profile: false
+- name: "Samar Province"
+  portal: "[bettersamar.vercel.app](https://bettersamar.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/rodneyestrada-dev/bettersamar)"
+  repo_owner: "rodneyestrada-dev"
+  repo_name: "bettersamar"
+  maintainer: "[@rodneyestrada-dev](https://github.com/rodneyestrada-dev)"
+  maintainers:
+    - handle: "rodneyestrada-dev"
+      url: "https://github.com/rodneyestrada-dev"
+      profile: false
+- name: "Silang, Cavite"
+  portal: "[bettersilang.org](https://www.bettersilang.org)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/0xDataBear/bettersilang)"
+  repo_owner: "0xDataBear"
+  repo_name: "bettersilang"
+  maintainer: "[@0xDataBear](https://github.com/0xDataBear)"
+  maintainers:
+    - handle: "0xDataBear"
+      url: "https://github.com/0xDataBear"
+      profile: false
+- name: "Solano, Nueva Vizcaya"
+  portal: "[transparency-portal.bettersolano.org](https://transparency-portal.bettersolano.org/)"
+  type: "🧩 Integrated"
+  integrated: true
+  parent_domain: "[bettersolano.org](https://bettersolano.org)"
+  repo: "[GitHub](https://github.com/BetterSolano/transparency-portal)"
+  repo_owner: "BetterSolano"
+  repo_name: "transparency-portal"
+  maintainer: "[@ramonloganjr](https://github.com/ramonloganjr)"
+  maintainers:
+    - handle: "ramonloganjr"
+      url: "/maintainers/ramonloganjr/"
+      profile: true
+- name: "Sorsogon Province"
+  portal: "[sorsogon-province-transparency-portal.vercel.app](https://sorsogon-province-transparency-portal.vercel.app/)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/jill1214/sorsogon-province-transparency-portal)"
+  repo_owner: "jill1214"
+  repo_name: "sorsogon-province-transparency-portal"
+  maintainer: "[@jill1214](https://github.com/jill1214)"
+  maintainers:
+    - handle: "jill1214"
+      url: "https://github.com/jill1214"
+      profile: false
+- name: "Taal, Batangas"
+  portal: "[taal.betterbatangas.org](https://taal.betterbatangas.org)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/pogicodes/batangas-transparency-portal/tree/taal)"
+  repo_owner: "pogicodes"
+  repo_name: "batangas-transparency-portal"
+  maintainer: "[@pogicodes](https://github.com/pogicodes)"
+  maintainers:
+    - handle: "pogicodes"
+      url: "https://github.com/pogicodes"
+      profile: false
+- name: "Talugtug, Nueva Ecija"
+  portal: "[talugtug-budget.vercel.app](https://talugtug-budget.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/adeidei/talugtug-budget)"
+  repo_owner: "adeidei"
+  repo_name: "talugtug-budget"
+  maintainer: "[@adeidei](https://github.com/adeidei)"
+  maintainers:
+    - handle: "adeidei"
+      url: "https://github.com/adeidei"
+      profile: false
+- name: "Tanza, Cavite"
+  portal: "[tanza-cavite-transparency-portal.vercel.app](https://tanza-cavite-transparency-portal.vercel.app)"
+  type: "🏛️ Standalone"
+  integrated: false
+  parent_domain: "-"
+  repo: "[GitHub](https://github.com/manalilib/transparency-portal)"
+  repo_owner: "manalilib"
+  repo_name: "transparency-portal"
+  maintainer: "[@manalilib](https://github.com/manalilib)"
+  maintainers:
+    - handle: "manalilib"
+      url: "https://github.com/manalilib"
+      profile: false
